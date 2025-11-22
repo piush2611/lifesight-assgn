@@ -1,0 +1,36 @@
+// .table {
+//     max-width: 1400px;
+//     border-collapse: collapse;
+//     font-family: Inter, sans-serif;
+
+//   }
+  
+//   .wrapper {
+//     width: 100%;
+//     height: 100%;
+//     display: block;
+//   }
+  
+.wrapper {
+    width: 100%;
+    max-width: 100vw;          
+    overflow-x: auto;          
+    overflow-y: visible;
+    -webkit-overflow-scrolling: touch;
+  
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+    background: white;
+  }
+  
+  .table {
+    min-width: 1200px;
+    // min-width: max-content;
+    border-collapse: collapse;
+  }
+  
+
+  .filter {
+    background-color: white;
+    color: white;
+  }

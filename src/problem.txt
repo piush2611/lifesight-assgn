@@ -1,0 +1,28 @@
+1. Performance & State Management Challenge
+
+Title: Marketing Dashboard Performance Optimization
+
+Objective:
+Evaluate how you handle large-scale data rendering, state management, and frontend performance tuning.
+
+Task:
+Build a React + TypeScript dashboard that:
+
+Loads a JSON dataset (~5,000 records) with channel, spend, impressions, conversions.
+
+Displays the data in a paginated table with sorting and filtering.
+
+Shows dynamically computed totals (spend, conversions, CTR).
+
+Optimizes rendering using React hooks (useMemo, useCallback) and proper keying.
+
+Uses Redux Toolkit or React Context API for state management.
+
+Includes a “Performance Insights” chart (Recharts or Chart.js).
+
+Targets Lighthouse Performance Score >90.
+
+Restriction:
+🚫 Do not use any CSS or component libraries (e.g., Tailwind, Bootstrap, Material UI, Ant Design).
+✅ All UI elements (buttons, inputs, tables, modals, etc.) must be custom-built.
+✅ You may use libraries only for charts or maps (e.g., Recharts, Chart.js, Mapbox, Leaflet).

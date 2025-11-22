@@ -1,0 +1,23 @@
+.header {
+  background: #f6f7f9;
+
+  tr {
+    border-bottom: 1px solid #e2e2e2;
+  }
+}
+
+.icons {
+    // display: flex;
+    // justify-content: space-around;
+    margin-left: 10px;
+}
+
+.col,
+.category {
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  text-align: left;
+}
+
